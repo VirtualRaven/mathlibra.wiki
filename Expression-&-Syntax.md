@@ -41,8 +41,8 @@ Strings are in by writing `"Hello world"`
  * `3`
  * `0.2`
  *  `.3`
- *  `4.2e2`
- *  `23e-4`
+ *  `4.2e2` Scientific notation
+ *  `23e-4` Scientific notation
 
 ### Matrices
   Matices is an different type of value which contains several numbers in a two dimensional grid.These are created using the bracket syntax seen in the example above. The pipe character "|" is used as an new line sign inside the brackets. Matrices initialized with the bracket syntax enforce that each row is of equal length.  
