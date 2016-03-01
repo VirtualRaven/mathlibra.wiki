@@ -61,6 +61,10 @@ Variables can also represent constant values. These works exactly like variables
 
 **Note:** Variables are not defined until assigning them an value. Evaluating expressions contaning undefined variables results in an error.
 **Note:** Both constant values and variables can be set and changed by the host application using the functions included in the external API  
+### Strings
+ Variables is a type which stores text which is created using using the following syntax `"hello world"` 
+ _This section will be expanded in the future_
+
 
 ###Functions
   Functions takes one or more value(s) and returns a new one. Functions mainly fall into three main categories,  
