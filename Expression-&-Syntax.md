@@ -53,27 +53,33 @@ To get the size of a matrix use the size function, for example
 **Note:** The matrix `[1]` represents an number equal to `1`.
 
 ### Variables
-  Variables can store any type of value and is created using the assignment operator "=" which takes an variable as an left hand side argument and a expression on the right hand side.  
+Variables can store any type of value and is created using the assignment operator "=" which takes an variable as an left hand side argument and a expression on the right hand side.  
 Example:
 * `x=2`
 * `x=sin(2)`  
+  
 Variables can also represent constant values. These works exactly like variables but their value can not be changed using the assignment operator. These constant values are set by the host application.
 
-**Note:** Variables are not defined until assigning them an value. Evaluating expressions contaning undefined variables results in an error.
+**Note:** Variables are not defined until assigning them an value. Evaluating expressions contaning undefined variables results in an error.  
+
 **Note:** Both constant values and variables can be set and changed by the host application using the functions included in the external API  
 ### Strings
- Variables is a type which stores text which is created using using the following syntax `"hello world"` 
+ Variables is a type which stores text which is created using using the following syntax `"hello world"`  
+ 
  _This section will be expanded in the future_
 
 
 ###Functions
-  Functions takes one or more value(s) and returns a new one. Functions mainly fall into three main categories,  
-*. _Built in_ functions that are defined by Mathlibra
-*. _Plugin_   functions that are defined by an external plugin
-* _User specified_ function which are defined by the end user  
-Type three is defined using the function operator ":" and defines an function in terms of x. For example
+  Functions takes one or more value(s) and returns a new one. Functions mainly fall into three main categories.
+  
+* _Built in_ - functions that are defined by Mathlibra
+* _Plugin_   - functions that are defined by an external plugin
+* _User specified_ - functions which are defined by the end user  
+  
+Type three is defined using the function definition operator ":" and defines an function in terms of x. For example
 * `f:x` defines the identity function f(x)=x
 * `f:sin(x)+2` defines the function f(x)=sin(x)+2  
+  
 User defined functions are in contrast to the other types limited to only taking one argument.
 
-**Note:** There exists an certain ambiguity in some expression due to the support for implicit multiplication. The expression `f(1+2)` can mean to different things depending on context. If the function f exists the expression will be interpreted as an function call with `1+2` as it's argument. On the other hand if f is an variable `f(102)` will be interpreted as `f*(1+2). If f is neither an defined function nor an variable f will be treated as undefined variable and thus the second case still applies.
+**Note:** There exists an certain ambiguity in some expression due to the support for implicit multiplication. The expression `f(1+2)` can mean to different things depending on context. If the function f exists the expression will be interpreted as an function call with `1+2` as it's argument. On the other hand if f is an variable `f(102)` will be interpreted as `f*(1+2)`. If f is neither an defined function nor an variable f will be treated as undefined variable and thus the second case still applies.
