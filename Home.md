@@ -1,0 +1,15 @@
+
+##Welcome to the Mathlibra wiki!
+
+I have tried to summarize the most important information about the Matlibra library in this wiki, but 
+if you feel something is missing please send me a message an I will try to help you
+
+### 1. Introduction
+Maybe the most important question is simply what is Mathlibra? Well to summarize it, it is an mathematical expression 
+interpreter library. The library in designed to be easy to embed within other applications, enabling it to parse and execute mathematical expression. Mathlibra was first conceived when trying to implement a scientific calculator, which should hint the intention of the library design. Later it was extended with support for several different host programming languages and an plugin-API was added. By adding plug-ins, the functionality of Mathlibra can be greatly extended.  
+
+### 2. Content
+   * Syntax
+   * Building Mathlibra
+   * Language support
+   * Plugins
