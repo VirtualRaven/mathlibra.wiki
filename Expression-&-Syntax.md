@@ -25,7 +25,7 @@ Scalar and matrice multiplication
 * `[3,1,2^4]*[7|5|1]` Vector multiplication
 * `[3,1,2^4][7|5|1]` Same as above
 
-Strings are in by writing `"Hello world"`
+Strings are created by writing `"Hello world"`
 
 ### Values
   Values is any constant representing a number, matrice, vector or string.  
