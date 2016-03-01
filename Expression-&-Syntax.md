@@ -30,12 +30,12 @@ Strings are in by writing `"Hello world"`
 ### Values
   Values is any constant representing a number, matrice, vector or string.  
 
-**Note:** Understanding values further than the definition given above is only important for plugin creators and mathlibra contributers.  All valid expression results in an value being created. For example `2*3` takes to values 2 and 3 and creates an new value 6. Variables are not values but are implicitly converted to values in all contexts requiring it. For example, `2*x` where x has the value 5 is evaluated to 10. Here the multiplication operator takes two values
+**Notes:** Understanding values further than the definition given above is only important for plugin creators and mathlibra contributers.  All valid expression results in an value being created. For example `2*3` takes to values 2 and 3 and creates an new value 6. Variables are not values but are implicitly converted to values in all contexts requiring it. For example, `2*x` where x has the value 5 is evaluated to 10. Here the multiplication operator takes two values
   and returns an new value. Here x is implicitly converted to the value 5. In the expression `x=2` the assignment operator '=' takes an left hand-side variable and an right hand-side value. Thus in this context variables are not implicitly converted to values.
 
 
 ### Numbers 
- Numbers in mathlibra is an type of value which represents points on the real line. These are stored as doubles.  
+ Numbers in mathlibra is an type of value which represents points on the real line. These are represented by floating point doubles.  
 
  All expressions below are valid numbers.
  * `3`
@@ -43,3 +43,33 @@ Strings are in by writing `"Hello world"`
  *  `.3`
  *  `4.2e2`
  *  `23e-4`
+
+### Matrices
+  Matices is an different type of value which contains several numbers in a two dimensional grid.These are created using the bracket syntax seen in the example above. The pipe character "|" is used as an new line sign inside the brackets. Matrices initialized with the bracket syntax enforce that each row is of equal length.  
+
+To get the size of a matrix use the size function, for example 
+`size([1,0,0|0,0,1])` which returns `[2,3]` which in turn  tells us the matrix has 2 rows and 3 columns.  
+
+**Note:** The matrix `[1]` represents an number equal to `1`.
+
+### Variables
+  Variables can store any type of value and is created using the assignment operator "=" which takes an variable as an left hand side argument and a expression on the right hand side.  
+Example:
+* `x=2`
+* `x=sin(2)`  
+Variables can also represent constant values. These works exactly like variables but their value can not be changed using the assignment operator. These constant values are set by the host application.
+
+**Note:** Variables are not defined until assigning them an value. Evaluating expressions contaning undefined variables results in an error.
+**Note:** Both constant values and variables can be set and changed by the host application using the functions included in the external API  
+
+###Functions
+  Functions takes one or more value(s) and returns a new one. Functions mainly fall into three main categories,  
+*. _Built in_ functions that are defined by Mathlibra
+*. _Plugin_   functions that are defined by an external plugin
+* _User specified_ function which are defined by the end user  
+Type three is defined using the function operator ":" and defines an function in terms of x. For example
+* `f:x` defines the identity function f(x)=x
+* `f:sin(x)+2` defines the function f(x)=sin(x)+2  
+User defined functions are in contrast to the other types limited to only taking one argument.
+
+**Note:** There exists an certain ambiguity in some expression due to the support for implicit multiplication. The expression `f(1+2)` can mean to different things depending on context. If the function f exists the expression will be interpreted as an function call with `1+2` as it's argument. On the other hand if f is an variable `f(102)` will be interpreted as `f*(1+2). If f is neither an defined function nor an variable f will be treated as undefined variable and thus the second case still applies.
