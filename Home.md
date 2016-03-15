@@ -1,8 +1,7 @@
 
 ##Welcome to the Mathlibra wiki!
 
-I have tried to summarize the most important information about the Matlibra library in this wiki, but 
-if you feel something is missing please send me a message an I will try to help you
+I have begun to summarize the most important information about the Matlibra library in this wiki and at the moment it is long from done.If you feel something you want is missing, please send me a message an I will try to help you.
 
 ### 1. Introduction
 Maybe the most important question is simply what is Mathlibra? Well to summarize it, it is an mathematical expression 
