@@ -10,3 +10,5 @@ interpreter library. The library in designed to be easy to embed within other ap
 To get an overview of Mathlibra i recommend reading the [Expression & Syntax page](https://github.com/VirtualRaven/mathlibra/wiki/Expression-&-Syntax).
 
 To learn about the different ways to interface with mathlibra see the [External APIs](https://github.com/VirtualRaven/mathlibra/wiki/External-APIs) page.
+
+If you are interested in creating a plug-in visit [Building-a-Plug-In](https://github.com/VirtualRaven/mathlibra/wiki/Building-a-Plug-In)
