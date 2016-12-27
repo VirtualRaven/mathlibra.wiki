@@ -1,3 +1,7 @@
+### Abstract
+ _This page provides an overview of Mathlibra's syntax and it's types using and example based approach.
+ It contains information directed both to the end-users and developers._
+
 ### Some examples
 Before describing details, lets showcase some of the valid expression
 * `67*2+1-2`  An simple arithmetic expression 
